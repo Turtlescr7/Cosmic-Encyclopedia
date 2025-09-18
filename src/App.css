@@ -1,0 +1,52 @@
+/* Navbar styles */
+nav {
+  background-color: #1f2833;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  border-bottom: 2px solid #45a29e;
+}
+
+nav a {
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #c5c6c7;
+}
+
+/* Content styling */
+h1,
+h2 {
+  color: #66fcf1;
+}
+
+p {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* Button */
+button {
+  cursor: pointer;
+  background-color: #45a29e;
+  color: #0b0c10;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #66fcf1;
+}
+
+/* Main content container */
+.container {
+  max-width: 900px; /* limits width for readability */
+  margin: 2rem auto; /* centers container horizontally with top/bottom spacing */
+  padding: 1rem 2rem; /* inner spacing so text isn’t against edges */
+}
